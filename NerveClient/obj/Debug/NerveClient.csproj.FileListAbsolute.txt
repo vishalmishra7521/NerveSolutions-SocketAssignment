@@ -1,0 +1,8 @@
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\bin\Debug\NerveClient.exe.config
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\bin\Debug\NerveClient.exe
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\bin\Debug\NerveClient.pdb
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\obj\Debug\NerveClient.csproj.AssemblyReference.cache
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\obj\Debug\NerveClient.csproj.CoreCompileInputs.cache
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\obj\Debug\NerveClient.exe
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\obj\Debug\NerveClient.pdb
+C:\Users\SS&C\OneDrive\Desktop\SocketAssignment\NerveClient\obj\Debug\NerveClient.exe.config

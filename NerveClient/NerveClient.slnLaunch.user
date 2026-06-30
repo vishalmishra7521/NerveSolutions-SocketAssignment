@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NerveClient.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NerveServer\\NerveServer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
